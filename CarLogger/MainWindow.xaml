@@ -1,0 +1,29 @@
+﻿<Window x:Class="CarLogger.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CarLogger"
+        mc:Ignorable="d"
+        Title="Car Logger" Height="300" Width="600">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Button x:Name="btnMake" Grid.Column="0" Content="Make"
+                Width="90" Height="45"
+                HorizontalAlignment="Center" VerticalAlignment="Center"
+                Click="btnMake_Click"/>
+        <Button x:Name="btnModel" Grid.Column="1" Content="Model"
+                Width="90" Height="45"
+                HorizontalAlignment="Center" VerticalAlignment="Center"
+                Click="btnModel_Click"/>
+        <Button x:Name="btnYear" Grid.Column="2" Content="Year"
+                Width="90" Height="45"
+                HorizontalAlignment="Center" VerticalAlignment="Center"
+                Click="btnYear_Click"/>
+    </Grid>
+</Window>
