@@ -4,7 +4,7 @@ namespace CarLogger
 {
     public partial class MainWindow : Window
     {
-        // THESE TWO LINES CONTROL THE WHOLE PROGRAM. CHANGE ONLY THESE TO SWAP COMPONENTS.
+        
         private ILogger _logger = new MessageBoxLogger();
         private IDateTimeGenerator _dateTimeGenerator = new NowDateTimeGenerator();
 
